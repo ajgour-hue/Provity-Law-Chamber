@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import BookConsultationButton from "@/components/booking/BookConsultationButton";
 
 const navLinks = [
   { name: "About", href: "/about" },
@@ -38,6 +39,7 @@ export default function Navbar() {
             fill="none"
             className="h-8 w-8 shrink-0"
             xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
           >
             <rect
               x="1.5"
@@ -97,12 +99,9 @@ export default function Navbar() {
 
         {/* Consultation Button */}
         <div className="hidden justify-self-end lg:flex">
-          <Link
-            href="/contact"
-            className="inline-flex items-center justify-center whitespace-nowrap rounded-[4px] border border-[#0B1F3A] bg-[#0B1F3A] px-[22px] py-[11px] text-sm font-semibold tracking-wide text-white transition-all duration-200 hover:-translate-y-[1px] hover:border-[#1B3A6B] hover:bg-[#1B3A6B]"
-          >
+          <BookConsultationButton className="inline-flex items-center justify-center whitespace-nowrap rounded-[4px] border border-[#0B1F3A] bg-[#0B1F3A] px-[22px] py-[11px] text-sm font-semibold tracking-wide text-white transition-all duration-200 hover:-translate-y-[1px] hover:border-[#1B3A6B] hover:bg-[#1B3A6B]">
             Schedule a Consultation
-          </Link>
+          </BookConsultationButton>
         </div>
 
         {/* Mobile Menu Button */}
@@ -143,13 +142,12 @@ export default function Navbar() {
           ))}
         </div>
 
-        <Link
-          href="/contact"
-          onClick={() => setIsOpen(false)}
+        <BookConsultationButton
+          onBeforeOpen={() => setIsOpen(false)}
           className="flex w-full items-center justify-center rounded-[4px] bg-[#0B1F3A] px-5 py-[13px] text-center text-[15px] font-semibold text-white transition-colors hover:bg-[#1B3A6B]"
         >
           Schedule a Consultation
-        </Link>
+        </BookConsultationButton>
       </div>
     </header>
   );

@@ -1,30 +1,30 @@
-
-import { ArrowUpRight, UserRound } from "lucide-react";
+import { UserRound } from "lucide-react";
+import { siteConfig } from "@/data/site";
 
 const teamMembers = [
   {
-    role: "Founder",
-    name: "Founder Name",
-    qualification: "Add verified qualifications",
-    areas: "Corporate · Civil",
+    role: siteConfig.founder.role,
+    name: siteConfig.founder.name,
+    qualification: `${siteConfig.founder.qualification} · Est. ${siteConfig.foundedYear}`,
+    areas: "TODO: Confirm practice areas from probity.docx",
   },
   {
-    role: "Partner",
-    name: "Partner Name",
-    qualification: "Add verified qualifications",
-    areas: "Corporate · Banking",
+    role: "TODO: Role",
+    name: "TODO: Team Member",
+    qualification: "TODO: Add verified qualifications",
+    areas: "TODO: Add verified practice areas",
   },
   {
-    role: "Associate",
-    name: "Associate Name",
-    qualification: "Add verified qualifications",
-    areas: "Criminal · Civil",
+    role: "TODO: Role",
+    name: "TODO: Team Member",
+    qualification: "TODO: Add verified qualifications",
+    areas: "TODO: Add verified practice areas",
   },
   {
-    role: "Associate",
-    name: "Associate Name",
-    qualification: "Add verified qualifications",
-    areas: "Family · Property",
+    role: "TODO: Role",
+    name: "TODO: Team Member",
+    qualification: "TODO: Add verified qualifications",
+    areas: "TODO: Add verified practice areas",
   },
 ];
 
@@ -32,7 +32,6 @@ export default function TeamGrid() {
   return (
     <section className="bg-white px-6 py-20 sm:py-24">
       <div className="mx-auto max-w-[1320px]">
-
         {/* Section Heading */}
         <div className="mb-12 max-w-2xl">
           <p className="mb-3 font-sans text-xs font-bold uppercase tracking-[0.2em] text-[#B8963E]">
@@ -44,8 +43,9 @@ export default function TeamGrid() {
           </h2>
 
           <p className="mt-4 font-sans text-sm leading-7 text-[#5B6B7F] sm:text-base">
-            Professional profiles highlighting qualifications,
-            experience and areas of practice.
+            Professional profiles highlighting qualifications, experience and
+            areas of practice. Additional team member profiles are marked TODO
+            pending verification.
           </p>
         </div>
 
@@ -53,7 +53,7 @@ export default function TeamGrid() {
         <div className="group/team grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {teamMembers.map((member, index) => (
             <article
-              key={`${member.role}-${index}`}
+              key={`${member.name}-${index}`}
               tabIndex={0}
               className="
                 group/card relative overflow-hidden
@@ -61,26 +61,15 @@ export default function TeamGrid() {
                 transition-all duration-500 ease-out
 
                 hover:z-10
-                hover:-translate-y-3
-                hover:scale-[1.03]
+                hover:-translate-y-2
                 hover:border-[#B8963E]
-                hover:shadow-[0_18px_45px_rgba(11,31,58,0.16)]
+                hover:shadow-[0_18px_45px_rgba(11,31,58,0.12)]
 
                 focus-visible:z-10
-                focus-visible:-translate-y-3
+                focus-visible:-translate-y-2
                 focus-visible:border-[#B8963E]
                 focus-visible:outline-none
-                focus-visible:shadow-[0_18px_45px_rgba(11,31,58,0.16)]
-
-                group-hover/team:blur-[3px]
-                group-hover/team:opacity-40
-                group-focus-within/team:blur-[3px]
-                group-focus-within/team:opacity-40
-
-                hover:!blur-none
-                hover:!opacity-100
-                focus-visible:!blur-none
-                focus-visible:!opacity-100
+                focus-visible:shadow-[0_18px_45px_rgba(11,31,58,0.12)]
               "
             >
               {/* Profile Placeholder */}
@@ -89,7 +78,7 @@ export default function TeamGrid() {
                   <UserRound
                     size={48}
                     strokeWidth={1}
-                    className="text-[#8FA0B5]"
+                    className={index === 0 ? "text-[#0B1F3A]" : "text-[#8FA0B5]"}
                     aria-hidden="true"
                   />
                 </div>
@@ -119,15 +108,6 @@ export default function TeamGrid() {
                   <p className="mt-2 font-sans text-sm leading-6 text-[#5B6B7F]">
                     {member.areas}
                   </p>
-                </div>
-
-                <div className="mt-5 flex justify-end">
-                  <ArrowUpRight
-                    size={19}
-                    strokeWidth={1.7}
-                    className="text-[#B8963E] transition-transform duration-300 group-hover/card:translate-x-1 group-hover/card:-translate-y-1"
-                    aria-hidden="true"
-                  />
                 </div>
               </div>
             </article>

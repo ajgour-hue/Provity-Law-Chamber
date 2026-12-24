@@ -3,22 +3,22 @@ import { CalendarDays } from "lucide-react";
 
 const milestones = [
   {
-    year: "YEAR",
+    year: "2016",
     title: "Firm Established",
     description:
-      "Add the verified establishment date and founding details of the firm.",
+      "PROVITY Law Chamber was founded by Adv. R.N. Mishra in 2016.",
   },
   {
-    year: "YEAR",
+    year: "TODO",
     title: "Practice Expansion",
     description:
-      "Add verified information about the development of practice areas.",
+      "TODO: Add verified information about the development of practice areas from probity.docx.",
   },
   {
-    year: "YEAR",
+    year: "TODO",
     title: "Key Milestone",
     description:
-      "Add an important verified achievement or professional milestone.",
+      "TODO: Add an important verified achievement or professional milestone from probity.docx.",
   },
 ];
 

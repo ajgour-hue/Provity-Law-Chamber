@@ -4,19 +4,19 @@ import { Award, BriefcaseBusiness, Users } from "lucide-react";
 const stats = [
   {
     id: 1,
-    value: "00+",
-    label: "Years of Practice",
+    value: "2016",
+    label: "Founded",
     icon: Award,
   },
   {
     id: 2,
-    value: "000",
+    value: "TODO",
     label: "Matters Handled",
     icon: BriefcaseBusiness,
   },
   {
     id: 3,
-    value: "00",
+    value: "TODO",
     label: "Advocates",
     icon: Users,
   },

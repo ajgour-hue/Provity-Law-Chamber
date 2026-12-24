@@ -1,9 +1,8 @@
-
 import type { Metadata } from "next";
 import { Inter, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import MobileContactBar from "@/components/layout/MobileContactBar";
-
+import BookingModalProvider from "@/components/booking/BookingModalProvider";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -18,9 +17,9 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "PROVITY | Legal Counsel",
+  title: "PROVITY Law Chamber | Legal Counsel",
   description:
-    "Strategic legal counsel for modern business. Corporate, civil, criminal and family matters.",
+    "PROVITY Law Chamber, founded in 2016 by Adv. R.N. Mishra. Corporate, civil, criminal, family, property and banking matters.",
 };
 
 export default function RootLayout({
@@ -30,11 +29,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${inter.variable} ${sourceSerif.variable} antialiased`}
-      >
-        {children}
-        <MobileContactBar />
+      <body className={`${inter.variable} ${sourceSerif.variable} antialiased`}>
+        <BookingModalProvider>
+          {children}
+          <MobileContactBar />
+        </BookingModalProvider>
       </body>
     </html>
   );

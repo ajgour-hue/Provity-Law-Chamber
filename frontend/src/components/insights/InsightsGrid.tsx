@@ -1,46 +1,22 @@
-
 "use client";
 
 import { useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 import InsightFilters from "./InsightFilters";
-
-const articles = [
-  {
-    title: "Understanding Corporate Legal Compliance",
-    category: "Corporate",
-    slug: "corporate-legal-compliance",
-    number: "01",
-  },
-  {
-    title: "Why Regulatory Compliance Matters",
-    category: "Compliance",
-    slug: "regulatory-compliance",
-    number: "02",
-  },
-  {
-    title: "Understanding the Dispute Resolution Process",
-    category: "Disputes",
-    slug: "dispute-resolution",
-    number: "03",
-  },
-];
+import { insights } from "@/data/insights";
 
 export default function InsightsGrid() {
   const [activeCategory, setActiveCategory] = useState("All");
 
   const filteredArticles =
     activeCategory === "All"
-      ? articles
-      : articles.filter(
-          (article) => article.category === activeCategory
-        );
+      ? insights
+      : insights.filter((article) => article.category === activeCategory);
 
   return (
     <section className="bg-white px-6 pt-8 pb-20 sm:pb-24">
       <div className="mx-auto max-w-[1320px]">
-
         {/* Section Heading */}
         <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
@@ -53,7 +29,8 @@ export default function InsightsGrid() {
           </div>
 
           <p className="max-w-md font-sans text-sm leading-6 text-[#5B6B7F]">
-            Browse our articles by subject to find relevant legal information.
+            Browse article slots by subject. Verified articles are marked TODO
+            pending publication by the firm.
           </p>
         </div>
 
@@ -69,13 +46,13 @@ export default function InsightsGrid() {
         <div className="mb-6 flex items-center justify-between">
           <p className="font-sans text-sm font-medium text-[#0B1F3A]">
             {activeCategory === "All"
-              ? "All Articles"
-              : `${activeCategory} Articles`}
+              ? "All Article Slots"
+              : `${activeCategory} Slots`}
           </p>
 
           <span className="font-sans text-xs text-[#8FA0B5]">
             {filteredArticles.length}{" "}
-            {filteredArticles.length === 1 ? "Article" : "Articles"}
+            {filteredArticles.length === 1 ? "Entry" : "Entries"}
           </span>
         </div>
 
@@ -112,7 +89,7 @@ export default function InsightsGrid() {
 
                 <div className="mt-auto flex items-center justify-between border-t border-[#E2E7F0] pt-5">
                   <span className="font-sans text-xs text-[#8FA0B5]">
-                    General information only. Not legal advice.
+                    {article.statusLabel} · Not legal advice.
                   </span>
 
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center border border-[#E2E7F0] text-[#B8963E] transition-all duration-300 group-hover:border-[#B8963E] group-hover:bg-[#0B1F3A] group-hover:text-white">
