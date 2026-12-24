@@ -4,7 +4,7 @@ import Footer from "@/components/layout/Footer";
 import AdminDashboard from "@/components/admin/AdminDashboard";
 
 export const metadata: Metadata = {
-  title: "Admin Portal | PROVITY Law Chamber",
+  title: "Admin Portal | PROBITY Law Chamber",
   description: "Protected administrator portal for managing enquiries.",
   robots: {
     index: false,

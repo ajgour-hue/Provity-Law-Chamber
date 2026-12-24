@@ -561,7 +561,7 @@ export default function AdminDashboard() {
         <div className="flex flex-col gap-4 border border-[#E2E7F0] bg-[#0B1F3A] p-6 text-white sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#B8963E]">
-              PROVITY Law Chamber · Admin
+              PROBITY Law Chamber · Admin
             </p>
             <h1 className="mt-1.5 font-serif text-2xl font-semibold text-white sm:text-3xl">
               Consultation Enquiries

@@ -56,7 +56,7 @@ export default function OurStory() {
 
           <div className="mt-7 space-y-5 text-sm leading-7 text-[#5B6B7F] sm:text-base sm:leading-8">
             <p>
-              Founded in {foundedYear} by {founder.name}, PROVITY Law Chamber
+              Founded in {foundedYear} by {founder.name}, PROBITY Law Chamber
               is built on the principles of integrity, clarity and diligence in
               legal practice.
             </p>

@@ -96,7 +96,7 @@ export default function BookingModalProvider({
             <div className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-[#E2E7F0] bg-[#0B1F3A] px-6 py-5 text-white sm:px-8">
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B8963E]">
-                  PROVITY Law Chamber
+                  PROBITY Law Chamber
                 </p>
                 <h2
                   id="booking-modal-title"

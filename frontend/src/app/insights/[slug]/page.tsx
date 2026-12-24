@@ -22,11 +22,11 @@ export async function generateMetadata({
   const item = getInsightBySlug(slug);
 
   if (!item) {
-    return { title: "Insight Not Found | PROVITY Law Chamber" };
+    return { title: "Insight Not Found | PROBITY Law Chamber" };
   }
 
   return {
-    title: `${item.category} Insight (TODO) | PROVITY Law Chamber`,
+    title: `${item.category} Insight (TODO) | PROBITY Law Chamber`,
     description: item.summary,
   };
 }

@@ -6,7 +6,7 @@ const milestones = [
     year: "2016",
     title: "Firm Established",
     description:
-      "PROVITY Law Chamber was founded by Adv. R.N. Mishra in 2016.",
+      "PROBITY Law Chamber was founded by Adv. R.N. Mishra in 2016.",
   },
   {
     year: "TODO",

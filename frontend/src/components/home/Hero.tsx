@@ -11,7 +11,7 @@ export default function Hero() {
         {/* LEFT CONTENT */}
         <div className="mx-auto w-full max-w-2xl md:mx-0">
           <span className="mb-5 inline-block text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B8963E]">
-            PROVITY LAW CHAMBER
+            PROBITY LAW CHAMBER
           </span>
 
           <h1 className="font-serif text-[34px] font-semibold leading-[1.15] tracking-tight text-white sm:text-5xl lg:text-[52px]">

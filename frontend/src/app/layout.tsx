@@ -17,9 +17,9 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "PROVITY Law Chamber | Legal Counsel",
+  title: "PROBITY Law Chamber | Legal Counsel",
   description:
-    "PROVITY Law Chamber, founded in 2016 by Adv. R.N. Mishra. Corporate, civil, criminal, family, property and banking matters.",
+    "PROBITY Law Chamber, founded in 2016 by Adv. R.N. Mishra. Corporate, civil, criminal, family, property and banking matters.",
 };
 
 export default function RootLayout({

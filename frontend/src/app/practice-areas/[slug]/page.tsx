@@ -27,12 +27,12 @@ export async function generateMetadata({
 
   if (!area) {
     return {
-      title: "Practice Area Not Found | PROVITY Law Chamber",
+      title: "Practice Area Not Found | PROBITY Law Chamber",
     };
   }
 
   return {
-    title: `${area.title} | PROVITY Law Chamber`,
+    title: `${area.title} | PROBITY Law Chamber`,
     description: area.shortDescription,
   };
 }

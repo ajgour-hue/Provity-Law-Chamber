@@ -1,4 +1,4 @@
-// TODO: Replace placeholders with verified articles approved by PROVITY Law Chamber.
+// TODO: Replace placeholders with verified articles approved by PROBITY Law Chamber.
 // Do not invent article text, authors, or publication dates.
 
 export type InsightCategory = "Corporate" | "Compliance" | "Disputes";

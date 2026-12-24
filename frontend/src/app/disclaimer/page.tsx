@@ -6,7 +6,7 @@ import Footer from "@/components/layout/Footer";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Disclaimer | PROVITY Law Chamber",
+  title: "Disclaimer | PROBITY Law Chamber",
   description: `Legal disclaimer for ${siteConfig.firmName}.`,
 };
 

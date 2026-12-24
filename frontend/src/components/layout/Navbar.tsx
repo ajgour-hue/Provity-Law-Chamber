@@ -32,7 +32,7 @@ export default function Navbar() {
         <Link
           href="/"
           className="flex items-center gap-3 justify-self-start"
-          aria-label="Provity Law Chamber Home"
+          aria-label="Probity Law Chamber Home"
         >
           <svg
             viewBox="0 0 32 32"
@@ -51,10 +51,11 @@ export default function Navbar() {
               strokeWidth="1.5"
             />
             <path
-              d="M9.5 9.5L16 22.5L22.5 9.5"
+              d="M11 8.5H16.8C19.6 8.5 20.6 9.8 20.6 11.4C20.6 13 19.4 14.3 16.8 14.3M11 14.3H16.8C19.9 14.3 21.2 15.7 21.2 17.6C21.2 19.5 19.8 21 16.8 21H11V8.5Z"
               stroke="#0B1F3A"
               strokeWidth="1.75"
               strokeLinecap="square"
+              strokeLinejoin="round"
             />
             <line
               x1="8"
@@ -68,7 +69,7 @@ export default function Navbar() {
 
           <div className="flex flex-col leading-tight">
             <span className="font-serif text-[19px] font-semibold tracking-tight text-[#0B1F3A]">
-              PROVITY
+              PROBITY
             </span>
             <span className="mt-1 text-[9px] font-bold uppercase tracking-[0.18em] text-[#B8963E]">
               LAW CHAMBER

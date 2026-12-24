@@ -34,7 +34,7 @@ export default async function Footer() {
           <div className="flex flex-col items-start">
             <Link
               href="/"
-              aria-label="Provity Law Chamber Home"
+              aria-label="Probity Law Chamber Home"
               className="group flex items-center gap-3"
             >
               <svg
@@ -54,10 +54,11 @@ export default async function Footer() {
                   strokeWidth="1.5"
                 />
                 <path
-                  d="M9.5 9.5L16 22.5L22.5 9.5"
+                  d="M11 8.5H16.8C19.6 8.5 20.6 9.8 20.6 11.4C20.6 13 19.4 14.3 16.8 14.3M11 14.3H16.8C19.9 14.3 21.2 15.7 21.2 17.6C21.2 19.5 19.8 21 16.8 21H11V8.5Z"
                   stroke="#EEF1F6"
                   strokeWidth="1.75"
                   strokeLinecap="square"
+                  strokeLinejoin="round"
                 />
                 <line
                   x1="8"
@@ -71,7 +72,7 @@ export default async function Footer() {
 
               <div className="flex flex-col leading-tight">
                 <span className="font-serif text-[19px] font-semibold tracking-tight text-white">
-                  PROVITY
+                  PROBITY
                 </span>
                 <span className="mt-1 text-[9px] font-bold uppercase tracking-[0.18em] text-[#B8963E]">
                   LAW CHAMBER
@@ -147,7 +148,7 @@ export default async function Footer() {
         {/* Bottom Bar */}
         <div className="flex flex-col gap-4 border-t border-white/10 py-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-[#8FA0B5]">
-            © {currentYear} PROVITY LAW CHAMBER. All rights reserved.
+            © {currentYear} PROBITY LAW CHAMBER. All rights reserved.
           </p>
 
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">

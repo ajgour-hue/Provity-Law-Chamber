@@ -125,7 +125,7 @@ export default function OfficeInfo() {
 
         <div className="h-[220px] w-full bg-[#EEF1F6]">
           <iframe
-            title="PROVITY Law Chamber Office Location"
+            title="PROBITY Law Chamber Office Location"
             src={mapUrl}
             width="100%"
             height="100%"

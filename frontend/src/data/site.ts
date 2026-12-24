@@ -1,6 +1,6 @@
 export const siteConfig = {
-  firmName: "PROVITY Law Chamber",
-  shortName: "PROVITY",
+  firmName: "PROBITY Law Chamber",
+  shortName: "PROBITY",
   tagline: "LAW CHAMBER",
   foundedYear: 2016,
   founder: {
