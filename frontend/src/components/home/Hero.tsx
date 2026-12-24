@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import BookConsultationButton from "@/components/booking/BookConsultationButton";
 
 export default function Hero() {
   return (
@@ -10,7 +11,7 @@ export default function Hero() {
         {/* LEFT CONTENT */}
         <div className="mx-auto w-full max-w-2xl md:mx-0">
           <span className="mb-5 inline-block text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B8963E]">
-            PROVITY LAW CHAMBER
+            PROBITY LAW CHAMBER
           </span>
 
           <h1 className="font-serif text-[34px] font-semibold leading-[1.15] tracking-tight text-white sm:text-5xl lg:text-[52px]">
@@ -26,16 +27,13 @@ export default function Hero() {
           <div className="mt-8 flex w-full flex-col gap-3 min-[420px]:flex-row">
 
             {/* Primary CTA */}
-            <Link
-              href="/contact"
-              className="group inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-[4px] border border-[#B8963E] bg-[#B8963E] px-[22px] py-3 font-sans text-sm font-semibold tracking-wide text-[#0B1F3A] transition-all duration-200 hover:-translate-y-[1px] hover:border-white hover:bg-white min-[420px]:w-auto"
-            >
+            <BookConsultationButton className="group inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-[4px] border border-[#B8963E] bg-[#B8963E] px-[22px] py-3 font-sans text-sm font-semibold tracking-wide text-[#0B1F3A] transition-all duration-200 hover:-translate-y-[1px] hover:border-white hover:bg-white min-[420px]:w-auto">
               Book Consultation
               <ArrowRight
                 size={17}
                 className="transition-transform duration-200 group-hover:translate-x-1"
               />
-            </Link>
+            </BookConsultationButton>
 
             {/* Secondary CTA */}
             <Link

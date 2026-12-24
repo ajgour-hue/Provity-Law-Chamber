@@ -1,4 +1,3 @@
-
 import {
   MapPin,
   Phone,
@@ -8,42 +7,44 @@ import {
   ArrowUpRight,
   Navigation,
 } from "lucide-react";
-
-const officeLocation =
-  "Near Zindal Hospital, Tirupati Street, Ayodhya Bypass, Bhopal, Madhya Pradesh, India";
+import { siteConfig } from "@/data/site";
 
 const officeDetails = [
   {
     icon: MapPin,
     title: "Office Address",
-    value:
-      "Near Zindal Hospital, Tirupati Street, Ayodhya Bypass, Bhopal, Madhya Pradesh.",
+    value: `${siteConfig.office.address} (TODO: verify against probity.docx)`,
   },
   {
     icon: Clock,
     title: "Office Hours",
-    value: "Add confirmed office hours",
+    value: siteConfig.office.hours ?? "TODO: Add confirmed office hours",
   },
   {
     icon: Phone,
     title: "Phone",
-    value: "Add office phone number",
+    value: siteConfig.office.phone ?? "TODO: Add confirmed office phone number",
   },
   {
     icon: Mail,
     title: "Email Address",
-    value: "Add official email address",
+    value:
+      siteConfig.office.email ?? "TODO: Add confirmed official email address",
   },
 ];
 
 export default function OfficeInfo() {
   const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(
-    officeLocation
+    siteConfig.office.address
   )}&output=embed`;
 
   const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    officeLocation
+    siteConfig.office.address
   )}`;
+
+  const whatsappUrl = siteConfig.office.whatsapp
+    ? `https://wa.me/${siteConfig.office.whatsapp.replace(/\D/g, "")}`
+    : null;
 
   return (
     <div className="flex flex-col gap-6">
@@ -54,7 +55,7 @@ export default function OfficeInfo() {
         </span>
 
         <h2 className="mt-3 font-serif text-2xl font-semibold text-[#0B1F3A]">
-          Let's Connect
+          Let&apos;s Connect
         </h2>
 
         <p className="mt-2 text-sm leading-6 text-[#5B6B7F]">
@@ -76,7 +77,7 @@ export default function OfficeInfo() {
                   <h3 className="text-sm font-semibold text-[#0B1F3A]">
                     {item.title}
                   </h3>
-                  <p className="mt-1 text-sm leading-6 text-[#5B6B7F]">
+                  <p className="mt-1 break-words text-sm leading-6 text-[#5B6B7F]">
                     {item.value}
                   </p>
                 </div>
@@ -85,16 +86,26 @@ export default function OfficeInfo() {
           })}
         </div>
 
-        <a
-          href="https://wa.me/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-7 flex min-h-12 items-center justify-center gap-2 bg-[#0B1F3A] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#1B3A6B]"
-        >
-          <MessageCircle size={18} className="text-[#B8963E]" />
-          WhatsApp Us
-          <ArrowUpRight size={16} />
-        </a>
+        {whatsappUrl ? (
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-7 flex min-h-12 items-center justify-center gap-2 bg-[#0B1F3A] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#1B3A6B]"
+          >
+            <MessageCircle size={18} className="text-[#B8963E]" />
+            WhatsApp Us
+            <ArrowUpRight size={16} />
+          </a>
+        ) : (
+          <a
+            href="#consultation-form"
+            className="mt-7 flex min-h-12 items-center justify-center gap-2 bg-[#0B1F3A] px-5 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#1B3A6B]"
+          >
+            <MessageCircle size={18} className="shrink-0 text-[#B8963E]" />
+            <span>WhatsApp Pending (TODO) — Use Form</span>
+          </a>
+        )}
       </div>
 
       {/* Map */}
@@ -105,7 +116,7 @@ export default function OfficeInfo() {
               Find Our Office
             </h3>
             <p className="mt-1 text-xs text-[#5B6B7F]">
-              Ayodhya Bypass, Bhopal
+              {siteConfig.office.shortAddress}
             </p>
           </div>
 
@@ -114,7 +125,7 @@ export default function OfficeInfo() {
 
         <div className="h-[220px] w-full bg-[#EEF1F6]">
           <iframe
-            title="PROVITY Law Chamber Office Location"
+            title="PROBITY Law Chamber Office Location"
             src={mapUrl}
             width="100%"
             height="100%"

@@ -1,6 +1,6 @@
 
-import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import BookConsultationButton from "@/components/booking/BookConsultationButton";
 
 export default function AboutCTA() {
   return (
@@ -28,13 +28,10 @@ export default function AboutCTA() {
               </p>
             </div>
 
-            <Link
-              href="/contact"
-              className="inline-flex min-h-12 shrink-0 items-center justify-center gap-3 border border-[#B8963E] bg-[#B8963E] px-6 py-3 text-sm font-semibold text-[#0B1F3A] transition-all duration-300 hover:border-white hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B8963E]"
-            >
+            <BookConsultationButton className="inline-flex min-h-12 shrink-0 items-center justify-center gap-3 border border-[#B8963E] bg-[#B8963E] px-6 py-3 text-sm font-semibold text-[#0B1F3A] transition-all duration-300 hover:border-white hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B8963E]">
               Book a Consultation
               <ArrowUpRight size={18} />
-            </Link>
+            </BookConsultationButton>
           </div>
         </div>
       </div>

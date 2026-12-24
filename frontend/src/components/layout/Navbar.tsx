@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import BookConsultationButton from "@/components/booking/BookConsultationButton";
 
 const navLinks = [
   { name: "About", href: "/about" },
@@ -31,13 +32,14 @@ export default function Navbar() {
         <Link
           href="/"
           className="flex items-center gap-3 justify-self-start"
-          aria-label="Provity Law Chamber Home"
+          aria-label="Probity Law Chamber Home"
         >
           <svg
             viewBox="0 0 32 32"
             fill="none"
             className="h-8 w-8 shrink-0"
             xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
           >
             <rect
               x="1.5"
@@ -49,10 +51,11 @@ export default function Navbar() {
               strokeWidth="1.5"
             />
             <path
-              d="M9.5 9.5L16 22.5L22.5 9.5"
+              d="M11 8.5H16.8C19.6 8.5 20.6 9.8 20.6 11.4C20.6 13 19.4 14.3 16.8 14.3M11 14.3H16.8C19.9 14.3 21.2 15.7 21.2 17.6C21.2 19.5 19.8 21 16.8 21H11V8.5Z"
               stroke="#0B1F3A"
               strokeWidth="1.75"
               strokeLinecap="square"
+              strokeLinejoin="round"
             />
             <line
               x1="8"
@@ -66,7 +69,7 @@ export default function Navbar() {
 
           <div className="flex flex-col leading-tight">
             <span className="font-serif text-[19px] font-semibold tracking-tight text-[#0B1F3A]">
-              PROVITY
+              PROBITY
             </span>
             <span className="mt-1 text-[9px] font-bold uppercase tracking-[0.18em] text-[#B8963E]">
               LAW CHAMBER
@@ -97,12 +100,9 @@ export default function Navbar() {
 
         {/* Consultation Button */}
         <div className="hidden justify-self-end lg:flex">
-          <Link
-            href="/contact"
-            className="inline-flex items-center justify-center whitespace-nowrap rounded-[4px] border border-[#0B1F3A] bg-[#0B1F3A] px-[22px] py-[11px] text-sm font-semibold tracking-wide text-white transition-all duration-200 hover:-translate-y-[1px] hover:border-[#1B3A6B] hover:bg-[#1B3A6B]"
-          >
+          <BookConsultationButton className="inline-flex items-center justify-center whitespace-nowrap rounded-[4px] border border-[#0B1F3A] bg-[#0B1F3A] px-[22px] py-[11px] text-sm font-semibold tracking-wide text-white transition-all duration-200 hover:-translate-y-[1px] hover:border-[#1B3A6B] hover:bg-[#1B3A6B]">
             Schedule a Consultation
-          </Link>
+          </BookConsultationButton>
         </div>
 
         {/* Mobile Menu Button */}
@@ -143,13 +143,12 @@ export default function Navbar() {
           ))}
         </div>
 
-        <Link
-          href="/contact"
-          onClick={() => setIsOpen(false)}
+        <BookConsultationButton
+          onBeforeOpen={() => setIsOpen(false)}
           className="flex w-full items-center justify-center rounded-[4px] bg-[#0B1F3A] px-5 py-[13px] text-center text-[15px] font-semibold text-white transition-colors hover:bg-[#1B3A6B]"
         >
           Schedule a Consultation
-        </Link>
+        </BookConsultationButton>
       </div>
     </header>
   );
