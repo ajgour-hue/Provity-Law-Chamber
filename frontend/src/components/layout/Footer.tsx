@@ -2,6 +2,7 @@ import Link from "next/link";
 import { cacheLife } from "next/cache";
 import { ArrowUpRight } from "lucide-react";
 import BookConsultationButton from "@/components/booking/BookConsultationButton";
+import { ProbityMark } from "@/components/layout/Navbar";
 
 const footerLinks = [
   { name: "Home", href: "/" },
@@ -37,38 +38,11 @@ export default async function Footer() {
               aria-label="Probity Law Chamber Home"
               className="group flex items-center gap-3"
             >
-              <svg
-                viewBox="0 0 32 32"
-                fill="none"
+              <ProbityMark
                 className="h-8 w-8 shrink-0"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
-                <rect
-                  x="1.5"
-                  y="1.5"
-                  width="29"
-                  height="29"
-                  rx="2"
-                  stroke="#EEF1F6"
-                  strokeWidth="1.5"
-                />
-                <path
-                  d="M11 8.5H16.8C19.6 8.5 20.6 9.8 20.6 11.4C20.6 13 19.4 14.3 16.8 14.3M11 14.3H16.8C19.9 14.3 21.2 15.7 21.2 17.6C21.2 19.5 19.8 21 16.8 21H11V8.5Z"
-                  stroke="#EEF1F6"
-                  strokeWidth="1.75"
-                  strokeLinecap="square"
-                  strokeLinejoin="round"
-                />
-                <line
-                  x1="8"
-                  y1="24.5"
-                  x2="24"
-                  y2="24.5"
-                  stroke="#B8963E"
-                  strokeWidth="1.5"
-                />
-              </svg>
+                strokeColor="#EEF1F6"
+                accentColor="#B8963E"
+              />
 
               <div className="flex flex-col leading-tight">
                 <span className="font-serif text-[19px] font-semibold tracking-tight text-white">

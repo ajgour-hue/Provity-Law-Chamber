@@ -29,7 +29,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${sourceSerif.variable} antialiased`}>
+      <body
+        suppressHydrationWarning
+        className={`${inter.variable} ${sourceSerif.variable} antialiased`}
+      >
         <BookingModalProvider>
           {children}
           <MobileContactBar />
