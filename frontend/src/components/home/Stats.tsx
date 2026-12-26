@@ -1,5 +1,5 @@
 
-import { Award, BriefcaseBusiness, Users } from "lucide-react";
+import { Award, Users } from "lucide-react";
 
 const stats = [
   {
@@ -11,12 +11,6 @@ const stats = [
   {
     id: 2,
     value: "TODO",
-    label: "Matters Handled",
-    icon: BriefcaseBusiness,
-  },
-  {
-    id: 3,
-    value: "TODO",
     label: "Advocates",
     icon: Users,
   },
@@ -25,16 +19,16 @@ const stats = [
 export default function Stats() {
   return (
     <section className="bg-white py-16 sm:py-20">
-      <div className="mx-auto grid max-w-[1320px] grid-cols-1 gap-0 px-6 sm:grid-cols-3 lg:px-8">
+      <div className="mx-auto grid max-w-4xl grid-cols-1 gap-0 px-6 sm:grid-cols-2 lg:px-8">
         {stats.map((stat, index) => {
           const Icon = stat.icon;
 
           return (
             <div
               key={stat.id}
-              className={`group flex items-center justify-center gap-5 border-b border-[#E2E7F0] py-7 sm:border-b-0 sm:py-5 ${
+              className={`group flex items-center justify-center gap-5 py-7 sm:py-5 ${
                 index !== stats.length - 1
-                  ? "sm:border-r sm:border-[#E2E7F0]"
+                  ? "border-b border-[#E2E7F0] sm:border-b-0 sm:border-r sm:border-[#E2E7F0]"
                   : ""
               }`}
             >
